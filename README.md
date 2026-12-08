@@ -71,13 +71,13 @@ It runs as a **crew**: the clipper bot (lead), a **Scout** (trends, scores, SEO)
 <tr>
 <td align="center" width="50%">
 <b>Full-view layout (the default now)</b><br>
-<a href="assets/demo-full-view-layout.mp4"><img src="assets/demo-full-view-layout.gif" width="260" alt="full-view layout demo"></a><br>
-<sub><a href="assets/demo-full-view-layout.mp4">▶ 18 s MP4 preview</a> · rendered with <code>scripts/blur_layout.sh</code></sub>
+<a href="https://github.com/Maliot100X/GTA6-AutoClipper-Agent/raw/v1.0.1/assets/demo-full-view-layout.mp4"><img src="assets/demo-full-view-layout.gif" width="260" alt="full-view layout demo"></a><br>
+<sub><a href="https://github.com/Maliot100X/GTA6-AutoClipper-Agent/raw/v1.0.1/assets/demo-full-view-layout.mp4">▶ 18 s MP4 preview</a> · rendered with <code>scripts/blur_layout.sh</code></sub>
 </td>
 <td align="center" width="50%">
 <b>Live clip, posted 2026-11-20</b><br>
 <a href="https://www.youtube.com/watch?v=KKRncjPhboY"><img src="assets/demo-live-clip.gif" width="260" alt="live bag-chase clip"></a><br>
-<sub><a href="assets/demo-live-clip-preview.mp4">▶ 18 s MP4 preview</a> · <a href="https://www.youtube.com/watch?v=KKRncjPhboY">watch on YouTube</a></sub>
+<sub><a href="https://github.com/Maliot100X/GTA6-AutoClipper-Agent/raw/v1.0.1/assets/demo-live-clip-preview.mp4">▶ 18 s MP4 preview</a> · <a href="https://www.youtube.com/watch?v=KKRncjPhboY">watch on YouTube</a></sub>
 </td>
 </tr>
 </table>

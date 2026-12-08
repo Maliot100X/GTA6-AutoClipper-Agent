@@ -1,0 +1,243 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "execution": "trusted-worker",
+  "pluginApi": 1,
+  "id": "gta6-autoclipper-agent",
+  "name": "GTA 6 AutoClipper Agent",
+  "version": "1.0.0",
+  "description": "Full GTA 6 clipping desk for Orca agents: installs the repo, its Python venv and 37 skills, and adds a command for every clipping, layout, research and posting tool.",
+  "author": {
+    "name": "Maliot100X"
+  },
+  "repository": "https://github.com/Maliot100X/GTA6-AutoClipper-Agent",
+  "license": "MIT",
+  "engines": {
+    "orca": ">=1.4.248"
+  },
+  "main": "worker/main.mjs",
+  "contributes": {
+    "commands": [
+      {
+        "id": "gta6.install",
+        "title": "GTA6: Install or update (copy repo, venv, tools, skills)"
+      },
+      {
+        "id": "gta6.installInTerminal",
+        "title": "GTA6: Install with system packages (terminal, asks for sudo)",
+        "when": "workspace"
+      },
+      {
+        "id": "gta6.status",
+        "title": "GTA6: Status (tools, venv, keys, skills)"
+      },
+      {
+        "id": "gta6.setupEnv",
+        "title": "GTA6: Set up .env from settings"
+      },
+      {
+        "id": "gta6.selfTest",
+        "title": "GTA6: Self-test all scripts"
+      },
+      {
+        "id": "gta6.startAgentJob",
+        "title": "GTA6: Start an agent on one clip job",
+        "when": "workspace"
+      },
+      {
+        "id": "gta6.showPaths",
+        "title": "GTA6: Show docs, assets and example paths"
+      },
+      {
+        "id": "gta6.uninstall",
+        "title": "GTA6: Uninstall (remove copied skills)"
+      },
+      {
+        "id": "gta6.run.trends",
+        "title": "GTA6: trends.py (gtavi)",
+        "when": "workspace"
+      },
+      {
+        "id": "gta6.run.streams",
+        "title": "GTA6: streams.py (gtavi)",
+        "when": "workspace"
+      },
+      {
+        "id": "gta6.run.moments",
+        "title": "GTA6: moments.py (gtavi)",
+        "when": "workspace"
+      },
+      {
+        "id": "gta6.run.cut",
+        "title": "GTA6: cut.py (gtavi)",
+        "when": "workspace"
+      },
+      {
+        "id": "gta6.run.check",
+        "title": "GTA6: check.py (gtavi)",
+        "when": "workspace"
+      },
+      {
+        "id": "gta6.run.live",
+        "title": "GTA6: live.py (gtavi)",
+        "when": "workspace"
+      },
+      {
+        "id": "gta6.run.twitch",
+        "title": "GTA6: twitch.py (gtavi)",
+        "when": "workspace"
+      },
+      {
+        "id": "gta6.run.payouts",
+        "title": "GTA6: payouts.py (gtavi)",
+        "when": "workspace"
+      },
+      {
+        "id": "gta6.run.questions",
+        "title": "GTA6: questions.py (gtavi)",
+        "when": "workspace"
+      },
+      {
+        "id": "gta6.run.translate",
+        "title": "GTA6: translate.py (gtavi)",
+        "when": "workspace"
+      },
+      {
+        "id": "gta6.run.secrets_map",
+        "title": "GTA6: secrets_map.py (gtavi)",
+        "when": "workspace"
+      },
+      {
+        "id": "gta6.run.facecam",
+        "title": "GTA6: facecam.py (gtavi)",
+        "when": "workspace"
+      },
+      {
+        "id": "gta6.run.blurLayout",
+        "title": "GTA6: Blur full-view layout (blur_layout.sh)",
+        "when": "workspace"
+      },
+      {
+        "id": "gta6.run.yt",
+        "title": "GTA6: YouTube Data API helper (yt.sh)",
+        "when": "workspace"
+      },
+      {
+        "id": "gta6.run.supadata",
+        "title": "GTA6: Supadata helper (supadata.sh)",
+        "when": "workspace"
+      },
+      {
+        "id": "gta6.run.postpone",
+        "title": "GTA6: Postpone helper (postpone.sh)",
+        "when": "workspace"
+      },
+      {
+        "id": "gta6.run.score",
+        "title": "GTA6: Viral score example (score.py)",
+        "when": "workspace"
+      },
+      {
+        "id": "gta6.run.autoEditor",
+        "title": "GTA6: auto-editor",
+        "when": "workspace"
+      },
+      {
+        "id": "gta6.run.ytdlp",
+        "title": "GTA6: yt-dlp",
+        "when": "workspace"
+      },
+      {
+        "id": "gta6.run.scenedetect",
+        "title": "GTA6: PySceneDetect",
+        "when": "workspace"
+      }
+    ],
+    "statusBarItems": [
+      {
+        "id": "gta6",
+        "text": "GTA6",
+        "icon": "rocket",
+        "tooltip": "GTA6 AutoClipper status",
+        "command": "gta6.status"
+      }
+    ],
+    "settings": [
+      {
+        "key": "installDir",
+        "title": "Working copy folder",
+        "description": "Where the repo is copied and run, like the installer clone. Empty means GTA6-AutoClipper-Agent in your home folder.",
+        "type": "string"
+      },
+      {
+        "key": "agents",
+        "title": "Agents to give the skills to",
+        "description": "Comma list of claude, codex, antigravity, cursor, grok. Skills that already exist are kept.",
+        "type": "string",
+        "default": "claude,codex,antigravity,cursor,grok"
+      },
+      {
+        "key": "launchAgent",
+        "title": "Agent for Start an agent on one clip job",
+        "description": "Agent id passed to Orca when it starts the job.",
+        "type": "string",
+        "default": "claude"
+      },
+      {
+        "key": "withPot",
+        "title": "Install the YouTube PO-token plugin",
+        "description": "Sets WITH_POT=1 for the installer.",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "key": "whisperPrefetch",
+        "title": "Download the Whisper small model during install",
+        "description": "Sets WHISPER_PREFETCH=1, about 460 MB.",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "key": "youtubeApiKey",
+        "title": "YOUTUBE_API_KEY",
+        "description": "Written to .env by Set up .env. Orca stores plugin settings as plain text.",
+        "type": "string"
+      },
+      {
+        "key": "supadataApiKey",
+        "title": "SUPADATA_API_KEY",
+        "description": "Written to .env by Set up .env. Orca stores plugin settings as plain text.",
+        "type": "string"
+      },
+      {
+        "key": "postponeApiKey",
+        "title": "POSTPONE_API_KEY",
+        "description": "Written to .env by Set up .env. Orca stores plugin settings as plain text.",
+        "type": "string"
+      },
+      {
+        "key": "firecrawlApiKey",
+        "title": "FIRECRAWL_API_KEY",
+        "description": "Written to .env by Set up .env. Orca stores plugin settings as plain text.",
+        "type": "string"
+      }
+    ]
+  },
+  "capabilities": [
+    {
+      "kind": "settings:own"
+    },
+    {
+      "kind": "notifications:show"
+    },
+    {
+      "kind": "workspace:read"
+    },
+    {
+      "kind": "terminal:send"
+    },
+    {
+      "kind": "agent:launch"
+    }
+  ]
+}

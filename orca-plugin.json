@@ -4,9 +4,9 @@
   "execution": "trusted-worker",
   "pluginApi": 1,
   "id": "gta6-autoclipper-agent",
-  "name": "GTA 6 AutoClipper Agent",
-  "version": "1.0.0",
-  "description": "Full GTA 6 clipping desk for Orca agents: installs the repo, its Python venv and 37 skills, and adds a command for every clipping, layout, research and posting tool.",
+  "name": "GTA 6 AutoClipper Agent (Unofficial)",
+  "version": "1.0.1",
+  "description": "Unofficial GTA 6 clipping desk for Orca agents, not affiliated with or endorsed by Rockstar Games or Take-Two Interactive: installs the repo, its Python venv and 37 skills, and adds a command for every clipping, layout, research and posting tool.",
   "author": {
     "name": "Maliot100X"
   },

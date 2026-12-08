@@ -1,5 +1,7 @@
 # GTA6 AutoClipper Agent as an Orca plugin
 
+> Unofficial fan-made tool: not affiliated with, endorsed by or sponsored by Rockstar Games or Take-Two Interactive. GTA and Grand Theft Auto are their trademarks.
+
 This folder is also an Orca plugin (`orca-plugin.json`, worker in `worker/`). The original repo files are untouched.
 
 Install in Orca: Settings → Plugins → add the community marketplace, search for "GTA 6 AutoClipper Agent", install and approve.

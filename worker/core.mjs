@@ -52,7 +52,7 @@ export function resolveConfig(settings = {}, home = homedir()) {
   }
 }
 
-const q = (s) => `'${String(s).replaceAll("'", `'\\''`)}'`
+export const q = (s) => `'${String(s).replaceAll("'", `'\\''`)}'`
 
 function which(cmd) {
   const dirs = (process.env.PATH ?? '').split(process.platform === 'win32' ? ';' : ':')
@@ -113,8 +113,8 @@ export function placeSkills(cfg, from = PLUGIN_ROOT) {
   const report = []
   for (const root of agentRoots(cfg.home)) {
     if (!cfg.wanted.includes(root.agent)) continue
-    // claude is install.sh's default target, so it is always served; the others only when the agent is installed.
-    if (root.agent !== 'claude' && !existsSync(root.agentHome)) { report.push(`${root.agent}: skipped (no ${root.agentHome})`); continue }
+    // Only agents that are installed on this machine (their home folder exists), claude included.
+    if (!existsSync(root.agentHome)) { report.push(`${root.agent}: skipped (no ${root.agentHome})`); continue }
     mkdirSync(root.skills, { recursive: true })
     let added = 0, kept = 0
     for (const n of names) {
@@ -158,6 +158,7 @@ export function startInstall(cfg) {
     INSTALL_DIR: cfg.installDir,
     SKILLS_DIR: agentRoots(cfg.home)[0].skills,
     SKIP_SYSTEM: '1',
+    SKIP_SKILLS: '1',
     WITH_POT: cfg.withPot ? '1' : '0',
     WHISPER_PREFETCH: cfg.whisperPrefetch ? '1' : '0'
   }

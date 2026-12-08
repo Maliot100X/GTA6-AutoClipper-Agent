@@ -2,7 +2,7 @@
 // Heavy or interactive tools open an Orca terminal (no timeout, real TTY, sudo prompts work); light checks run here.
 import {
   TOOLS, placeSkills, removeSkills, resolveConfig, selfTest, setupEnv, startInstall,
-  status, syncRepo, tailInstallLog, terminalLine, missingSystemTools, PLUGIN_ROOT, agentRoots
+  status, syncRepo, tailInstallLog, terminalLine, missingSystemTools, PLUGIN_ROOT, agentRoots, q
 } from './core.mjs'
 
 const MASTER_PROMPT =
@@ -58,9 +58,9 @@ export default function activate(orca) {
     const cfg = await config()
     const sync = syncRepo(cfg)
     const skills = placeSkills(cfg, PLUGIN_ROOT)
-    const env = `INSTALL_DIR='${cfg.installDir}' SKILLS_DIR='${agentRoots(cfg.home)[0].skills}'` +
+    const env = `INSTALL_DIR=${q(cfg.installDir)} SKILLS_DIR=${q(agentRoots(cfg.home)[0].skills)} SKIP_SKILLS=1` +
       `${cfg.withPot ? ' WITH_POT=1' : ''}${cfg.whisperPrefetch ? ' WHISPER_PREFETCH=1' : ''}`
-    const id = await openTerminal('GTA6 install', `cd '${cfg.installDir}' && ${env} bash ./install.sh`, true)
+    const id = await openTerminal('GTA6 install', `cd ${q(cfg.installDir)} && ${env} bash ./install.sh`, true)
     return `${sync.synced ? `Copied ${sync.files} files. ` : ''}${skills.join('; ')}. install.sh (with apt/brew system packages) is running in terminal ${id}.`
   })
 
@@ -99,7 +99,6 @@ export default function activate(orca) {
 
   reg('gta6.startAgentJob', async () => {
     const cfg = await config()
-    placeSkills(cfg, PLUGIN_ROOT)
     const workspaceId = await focusedWorkspace()
     const { terminalId } = await call('agent.launch', { workspaceId, agent: cfg.launchAgent, prompt: MASTER_PROMPT })
     return `Started ${cfg.launchAgent} in terminal ${terminalId} with the master-guide prompt.`

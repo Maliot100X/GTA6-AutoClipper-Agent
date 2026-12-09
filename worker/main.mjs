@@ -106,7 +106,7 @@ export default function activate(orca) {
 
   reg('gta6.showPaths', async () => {
     const cfg = await config()
-    const msg = [`Working copy: ${cfg.installDir}`, `Assets: ${cfg.installDir}/assets (hero banner, infographics, frames)`,
+    const msg = [`Working copy: ${cfg.installDir}`, `Assets: ${cfg.installDir}/assets (hero banner, infographics)`,
       `Docs: ${cfg.installDir}/docs`, `Example job: ${cfg.installDir}/examples/clip-2026-11-20`, `Plugin files: ${PLUGIN_ROOT}`].join('\n')
     await notify('GTA6 AutoClipper paths', msg)
     return msg

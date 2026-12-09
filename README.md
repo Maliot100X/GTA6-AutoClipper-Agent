@@ -80,8 +80,6 @@ It runs as a **crew**: the clipper bot (lead), a **Scout** (trends, scores, SEO)
 </tr>
 </table>
 
-<p align="center"><img src="assets/clip-thumbnail.jpg" width="220" alt="thumbnail"> &nbsp; <img src="assets/frame-full-view-layout.jpg" width="220" alt="full view frame"> &nbsp; <img src="assets/frame-live-clip.jpg" width="220" alt="live clip frame"></p>
-
 <sub>Gameplay: <a href="https://www.youtube.com/watch?v=2EaoIgWAW5g">LuxeDude, "10 HOURS of GTA 6 Free Roam Gameplay! (No Spoilers)"</a>, credited in every post. Full example job in <a href="examples/">examples/</a>.</sub>
 
 ---
@@ -322,7 +320,7 @@ GTA6-AutoClipper-Agent/
 ├── skills/                 37 agent skills
 ├── docs/                   ARCHITECTURE · LAYOUT · PUBLISHING · POSTING_WORKFLOW · QUICKSTART · GROK_TEMPLATE · FULL_RESTORE
 ├── examples/clip-2026-11-20  viral scores · check.py output · approval + publish packs
-├── assets/                 JPG images (banner, infographics, frames) and PROMPTS.md
+├── assets/                 JPG images (banner, infographics) and PROMPTS.md
 ├── LINKS.md · CREDITS.md · LICENSE
 ```
 

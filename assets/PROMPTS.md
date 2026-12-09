@@ -18,11 +18,4 @@ crisp clean sans-serif typography, high contrast, cinematic lighting, no logos, 
 | `toolchain-card.jpg` | grid of 8 glass tiles: yt-dlp, ffmpeg, faster-whisper, PySceneDetect, auto-editor, trendspy, gtavi scripts, check.py; header "Toolchain" |
 | `connectors-card.jpg` | central AI core orb wired to 7 tiles: Zernio, Postpone, vidIQ, TubeAlfred, Supadata, YouTube Data API, Firecrawl; header "Connectors" |
 
-## Real frames (not generated)
-| File | Source |
-|---|---|
-| `frame-full-view-layout.jpg` | rendered with `scripts/blur_layout.sh` from LuxeDude's free-roam VOD |
-| `frame-live-clip.jpg` | the published 2026-11-20 bag-chase clip |
-| `clip-thumbnail.jpg` | the thumbnail used for that post |
-
 Want to regenerate with Grok Imagine or another model? Paste the shared style + one subject line.

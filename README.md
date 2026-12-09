@@ -21,7 +21,7 @@ Finds viral gameplay, cuts 60-90 s full-view vertical clips, writes per-platform
 <img src="https://img.shields.io/badge/license-MIT-00e5ff" alt="MIT">
 </p>
 
-<a href="#-one-command-install">Install</a> · <a href="#-demo">Demo</a> · <a href="#-full-view-layout">Layout</a> · <a href="#-pipeline">Pipeline</a> · <a href="#-grok-bot-template">Grok template</a> · <a href="#-live-results-2026-11-20">Live results</a> · <a href="LINKS.md">Full links</a>
+<a href="#-one-command-install">Install</a> · <a href="#-full-view-layout">Layout</a> · <a href="#-pipeline">Pipeline</a> · <a href="#-grok-bot-template">Grok template</a> · <a href="#-live-results-2026-11-20">Live results</a> · <a href="LINKS.md">Full links</a>
 
 </div>
 
@@ -29,22 +29,21 @@ Finds viral gameplay, cuts 60-90 s full-view vertical clips, writes per-platform
 
 ## Table of contents
 1. [What it does](#-what-it-does)
-2. [Demo](#-demo)
-3. [Full-view layout](#-full-view-layout)
-4. [Pipeline](#-pipeline)
-5. [Toolchain](#-toolchain)
-6. [Skills](#-skills)
-7. [Connectors](#-connectors)
-8. [One-command install](#-one-command-install)
-9. [Manual setup, step by step](#-manual-setup-step-by-step)
-10. [Usage examples](#-usage-examples)
-11. [Grok Bot template](#-grok-bot-template)
-12. [Live results (2026-11-20)](#-live-results-2026-11-20)
-13. [Repo layout](#-repo-layout)
-14. [Security](#-security)
-15. [Credits](#-credits)
-16. [License](#-license)
-17. [Author](#-author)
+2. [Full-view layout](#-full-view-layout)
+3. [Pipeline](#-pipeline)
+4. [Toolchain](#-toolchain)
+5. [Skills](#-skills)
+6. [Connectors](#-connectors)
+7. [One-command install](#-one-command-install)
+8. [Manual setup, step by step](#-manual-setup-step-by-step)
+9. [Usage examples](#-usage-examples)
+10. [Grok Bot template](#-grok-bot-template)
+11. [Live results (2026-11-20)](#-live-results-2026-11-20)
+12. [Repo layout](#-repo-layout)
+13. [Security](#-security)
+14. [Credits](#-credits)
+15. [License](#-license)
+16. [Author](#-author)
 
 ---
 
@@ -62,25 +61,6 @@ Finds viral gameplay, cuts 60-90 s full-view vertical clips, writes per-platform
 | 8. **Learn** | 24-72 h numbers feed the next pick | `gtavi-learning-loop` |
 
 It runs as a **crew**: the clipper bot (lead), a **Scout** (trends, scores, SEO) and an **Editor** (cut, QA), coordinated in one group chat, plus a daily 09:00 routine.
-
----
-
-## 🎬 Demo
-
-<table>
-<tr>
-<td align="center" width="50%">
-<b>Full-view layout (the default now)</b><br>
-<sub>Rendered with <code>scripts/blur_layout.sh</code></sub>
-</td>
-<td align="center" width="50%">
-<b>Live clip, posted 2026-11-20</b><br>
-<sub><a href="https://www.youtube.com/watch?v=KKRncjPhboY">▶ Watch on YouTube</a></sub>
-</td>
-</tr>
-</table>
-
-<sub>Gameplay: <a href="https://www.youtube.com/watch?v=2EaoIgWAW5g">LuxeDude, "10 HOURS of GTA 6 Free Roam Gameplay! (No Spoilers)"</a>, credited in every post. Full example job in <a href="examples/">examples/</a>.</sub>
 
 ---
 
@@ -337,6 +317,8 @@ GTA6-AutoClipper-Agent/
 ## 🙏 Credits
 
 Built on [**gtavi-claudecode** by @Bodila51](https://github.com/Bodila51/gtavi-claudecode), with [auto-editor @WyattBlue](https://github.com/WyattBlue/auto-editor), [PySceneDetect @Breakthrough](https://github.com/Breakthrough/PySceneDetect), [faster-whisper @SYSTRAN](https://github.com/SYSTRAN/faster-whisper), [yt-dlp @yt-dlp](https://github.com/yt-dlp/yt-dlp), [trendspy @sdil87](https://github.com/sdil87/trendspy), [bgutil-ytdlp-pot-provider @Brainicism](https://github.com/Brainicism/bgutil-ytdlp-pot-provider), [FFmpeg](https://ffmpeg.org), skill packs from [@social-media-skills](https://github.com/social-media-skills/skills), [@Illyism](https://github.com/Illyism/seo-skills) and [@ScrapeCreators](https://github.com/ScrapeCreators/social-media-research-skills), and the [Zernio](https://zernio.com), [Postpone](https://www.postpone.app), [vidIQ](https://vidiq.com), [TubeAlfred](https://tubealfred.com), [Supadata](https://supadata.ai), [YouTube Data API](https://developers.google.com/youtube/v3) and [Firecrawl](https://www.firecrawl.dev) services. Full list with licenses: [CREDITS.md](CREDITS.md).
+
+Gameplay: [LuxeDude, "10 HOURS of GTA 6 Free Roam Gameplay! (No Spoilers)"](https://www.youtube.com/watch?v=2EaoIgWAW5g), credited in every post. Full example job in [examples/](examples/).
 
 > Unofficial fan project. Not affiliated with Rockstar Games or Take-Two Interactive. Clips credit the original creators.
 

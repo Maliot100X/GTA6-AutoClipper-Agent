@@ -21,8 +21,8 @@ crisp clean sans-serif typography, high contrast, cinematic lighting, no logos, 
 ## Real frames (not generated)
 | File | Source |
 |---|---|
-| `frame-full-view-layout.jpg`, `demo-full-view-layout.mp4/.gif` | rendered with `scripts/blur_layout.sh` from LuxeDude's free-roam VOD |
-| `frame-live-clip.jpg`, `demo-live-clip-preview.mp4`, `demo-live-clip.gif` | the published 2026-11-20 bag-chase clip (18 s / 6 s excerpts, 540x960) |
+| `frame-full-view-layout.jpg` | rendered with `scripts/blur_layout.sh` from LuxeDude's free-roam VOD |
+| `frame-live-clip.jpg` | the published 2026-11-20 bag-chase clip |
 | `clip-thumbnail.jpg` | the thumbnail used for that post |
 
 Want to regenerate with Grok Imagine or another model? Paste the shared style + one subject line.
